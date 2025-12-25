@@ -1,5 +1,7 @@
 # 🐸 Zuma - 祖玛游戏
 
+> Claude-Code-Testing: 为了学习测试 Claude Code 的各类功能而创建的仓库
+
 一个使用 Python 和 Pygame 开发的经典祖玛消除游戏，采用柔和的莫兰迪配色风格。
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
