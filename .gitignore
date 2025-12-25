@@ -1,0 +1,38 @@
+# ╭──────────────────────────────────────────────────────────────╮
+# │  Python .gitignore (◕‿◕)                                    │
+# ╰──────────────────────────────────────────────────────────────╯
+
+# Python 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+.env
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude 配置（本地使用）
+.claude/
+
+# 分发和打包
+dist/
+build/
+*.egg-info/
+
+# 测试和覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 日志文件
+*.log
